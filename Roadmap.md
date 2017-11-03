@@ -1,4 +1,4 @@
-This is the roadmap and release plan of the `libnekit`, create an issue if you have any suggestion.
+This is the roadmap of the `libnekit`, create an issue if you have any suggestion.
 
 ## 0.1
 
@@ -12,4 +12,4 @@ This is the roadmap and release plan of the `libnekit`, create an issue if you h
 ***
 
 * Remove all support for non-RFC protocol.
-* 
+* Plugin system to support custom flow coder.
